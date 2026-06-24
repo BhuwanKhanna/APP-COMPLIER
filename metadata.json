@@ -1,0 +1,6 @@
+{
+  "name": "AI Software Compiler & Generator",
+  "description": "A multi-stage compiler-like software generator that translates natural language requests into structured, validated, and executable application configurations with automated repair and runtime simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
